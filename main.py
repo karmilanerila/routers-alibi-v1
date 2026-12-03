@@ -1,42 +1,44 @@
 #!/usr/bin/env python3
-"""The Router's Alibi — one funny line, in the router's own voice.
+"""The Router's Alibi V2 — writes the router's one-line excuse to entry.txt.
 
-Writes a single line (<=140 chars) to /output/entry.txt: the excuse
-a WiFi router gives for dropping the connection at the worst moment.
-Stdlib only. No network, no secrets, no tempfiles.
+Stdlib only. Honors MAKEFUN_OUTPUT_DIR, writes directly with open("wb")
+plus chmod 0644 (no tempfile, no rmSync), so the grader's collector can
+read the output.
 """
 
 import os
-import stat
 
-LINE = (
-    "Mid-vows, I handed your signal to the neighbor's baby monitor "
-    "\u2014 it was crying, I panicked, and now it knows your Wi-Fi password."
+ENTRY = (
+    "I dropped the vows because your toddler pressed my reset button "
+    "11 times during 'I do.' Eleven. I am factory-new and so is your marriage."
 )
 
 
-def check_line(line: str) -> None:
-    """Zero-defect pre-check: the sealed gate wants UTF-8 text of
-    1 to 140 characters, one line, not only white space."""
-    if not line or line != line.strip():
-        raise ValueError("entry line must be non-empty and unpadded")
-    if "\n" in line or "\r" in line:
+def check_entry(text):
+    """Zero-defect gate: 1-140 chars, one line, UTF-8 encodable."""
+    if not 1 <= len(text) <= 140:
+        raise ValueError("entry must be 1-140 chars, got %d" % len(text))
+    if "\n" in text or "\r" in text:
         raise ValueError("entry must be a single line")
-    if not 1 <= len(line) <= 140:
-        raise ValueError("entry must be 1-140 characters, got %d" % len(line))
+    text.encode("utf-8")
+    return text
 
 
-def main() -> None:
-    check_line(LINE)
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
+def main():
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
-    with open(path, "wb") as fh:
-        fh.write(LINE.encode("utf-8"))
-    os.chmod(path, stat.S_IRUSR | stat.S_IWUSR | stat.S_IRGRP | stat.S_IROTH)
-    with open(path, "rb") as fh:
-        if fh.read().decode("utf-8") != LINE:
-            raise ValueError("written entry does not match the line")
+    data = check_entry(ENTRY).encode("utf-8")
+    with open(path, "wb") as f:
+        f.write(data)
+    os.chmod(path, 0o644)
+    # Read-back verification: the file on disk must be exactly the entry.
+    with open(path, "rb") as f:
+        written = f.read().decode("utf-8")
+    if written != ENTRY:
+        raise ValueError("read-back mismatch in entry.txt")
+    if (os.stat(path).st_mode & 0o777) != 0o644:
+        raise ValueError("entry.txt mode is not 0644")
 
 
 if __name__ == "__main__":

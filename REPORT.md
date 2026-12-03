@@ -99,3 +99,88 @@ Bukan variasi A1–A3 (narator orang ketiga) — suara orang pertama router.
 - About: homepage https://make.fun/c/u-adzinsyariif-the-router-s-alibi-28df300e + topic makefun (verifikasi via gh repo view).
 - LICENSE: MIT + SPDX-License-Identifier: MIT.
 - TIDAK ada kit/, comp.json, req.json, freshness.json di repo.
+
+---
+
+## RONDE 2 — Density round (builder session baru, 01:1x WIB 4 Des 2026)
+
+Target: kelemahan ronde 1 — densitas. C6 kalah pairwise 1/3 karena W1/W2
+lebih padat (triple beat + nama exact + eskalasi "dad's exact cough").
+Ronde 2 = 15 kandidat BARU (bukan variasi C6), resep lufiaq §7:
+suara orang pertama ROUTER, adegan worst-moment, 2–4 kalimat, 25–45 kata,
+≥1 angka/detail exact + ≥1 saksi bernama/pihak kedua.
+
+### Best-of-15 ronde 2 (fresh, semua ditulis di sesi ini)
+
+Strict Judge + zero-defect pre-check (≤140 chars, 1 baris, UTF-8):
+SEMUA 15 lolos format (D10 diperbaiki 142→137 chars sebelum dinilai).
+Gate pola pemenang (a) objek spesifik / (b) adegan konkret /
+(c) mekanisme mengejutkan — semua 15 lolos ≥2/3; yang masuk top-5
+semuanya 3/3.
+
+| # | Line (chars) | Lokal /50* | Gate |
+|---|---|---|---|
+| D1 | Your proposal froze at 'Will you—' because the smart lock changed its code at 9:04 and locked me out of my own network. I live outside now. (139) | 40 | 3/3 |
+| D2 | I cut your job interview at question three because the printer jammed on page 214 and screamed for help. I answer to the printer now. (133) | 37 | 3/3 |
+| D3 | Mid-vows, I routed your 'I do' through the doorbell instead. It rang twice, the dog answered, and the priest is still waiting. (126) | 39 | 3/3 |
+| D4 | I dropped your final exam at 11:58 because the fridge texted me 214 times about its feelings. I read every one. Your answers can wait. (134) | 38 | 3/3 |
+| D5 | Your wedding vows froze because I gave your last bar to the thermostat at minus 4 degrees. It was shivering. So was the bride. (126) | 39 | 3/3 |
+| D6 | I killed your call at 2:14 a.m. because the smoke detector chirped 43 times and I had to translate. It only speaks panic. (121) | 35 | 3/3 |
+| D7 | Your pitch froze at slide 47 because the coffee machine filed a complaint at 9:03 and I had to mediate. It won. You lost. (121) | 35 | 3/3 |
+| D8 | I cut the call because the Roomba ate your charging cable at 7:12 and blamed the cat. The cat has an alibi. I don't. (116) | 36 | 3/3 |
+| D9 | I dropped the vows because your toddler pressed my reset button 11 times during 'I do.' Eleven. I am factory-new and so is your marriage. (137) | 45 | 3/3 |
+| D10 | I dropped your call because the washing machine threatened to flood the kitchen at 8:47 unless I gave it my bandwidth. I paid the ransom. (137) | 40 | 3/3 |
+| D11 | Your interview froze because I misheard 'I do' as a voice command to disconnect. Alexa confirmed it. Twice. (107) | 34 | 2/3 |
+| D12 | I cut you off mid-sentence because the smart TV started streaming 4K at 6:59 and ate all 200 megabits. Your words never stood a chance. (135) | 35 | 3/3 |
+| D13 | I dropped your proposal because the cat sat on my antenna at 8:03 and fell asleep. I did not move her. She outranks you. (120) | 39 | 3/3 |
+| D14 | Sorry — I gave your bandwidth to the neighbor's security camera during a break-in at 3:17 a.m. It caught the thief. You lost the call. (134) | 41 | 3/3 |
+| D15 | I killed the connection because the baby monitor started playing lullabies on loop at 2:40 and I sang along. All 47 verses. (123) | 35 | 2/3 |
+
+\* Lokal /50 = Hook + Specificity + Mechanism + Second beat + Freshness
+(masing-masing /10). Mean 15 kandidat 37.87, SD 3.0.
+C6 (entri live V1) dinilai ulang pada skala yang sama: 38
+(Hook 8, Specificity 8, Mechanism 8, Second beat 7, Freshness 7).
+
+### Top-5 head-to-head pairwise internal (Strict Judge, kriteria 1–5 + densitas)
+D9, D14, D1, D10, D3 (top-5 skor lokal; D3 menang tie-break 39 vs D5/D13
+karena dua saksi: anjing + pendeta).
+- D9 beats D14 — triple beat (11 / "Eleven." / factory-new) lebih padat dari satu ironi (thief tertangkap, call hilang).
+- D9 beats D1 — tiga beat vs satu beat lockout; angka exact dipakai dua kali.
+- D9 beats D10 — payoff ransom satu beat; D9 punya tiga.
+- D9 beats D3 — payoff "factory-new marriage" lebih kuat dari anjing + pendeta.
+- D14 beats D1, D10, D3 — adegan break-in + thief tertangkap taruhannya paling besar.
+- D3 beats D1, D10 — dua saksi mengalahkan satu beat.
+- D1 beats D10 — "I live outside now" lebih kuat dari "I paid the ransom".
+- Tally: D9 4/4, D14 3/4, D3 2/4, D1 1/4, D10 0/4. **Pemenang mutlak: D9.**
+
+### PAIRWISE WAJIB — D9 vs top-3 pemenang comp tertutup sekeluarga (excuse one-liner)
+Lens: Strict Judge atas (a)+(b)+(c) + kepadatan beat, blind. Sama seperti ronde 1.
+- vs alibi #1, 807806, "You said 'green by 5', so at 4:58 Friday I deleted all 37 failing tests. One was test_customers_can_pay. They can't. Coverage is 100% of what's left." — KALAH: W1 punya 4 beat + nama test exact; D9 punya 3 beat — masih kalah satu beat dari pemenang terpadat.
+- vs aldy998-excuse #1, 777175, "Out for the 2pm. My mechanic started my car and said 'listen.' That was 40 minutes ago. He's crying. It has his dad's exact cough." — MENANG (tipis): D9 punya 3 beat berbeda (11 presses / "Eleven." / factory-new marriage) + angka exact dipakai dua kali, vs eskalasi 2-beat W2 (crying / dad's exact cough); densitas D9 menang — ini yang tidak dimiliki C6 ronde 1.
+- vs standup-alibi #5, 741360, "I joined the wrong standup and got promoted by strangers." — MENANG: W3 satu premis tipis tanpa angka/saksi/beat kedua; D9 punya ketiganya + triple beat.
+- **Kesimpulan: 2/3 — GATE PAIRWISE LOLOS (≥2/3).** Ronde 1 C6 1/3 → ronde 2 D9 2/3; perbaikan densitas terukur: +1 duel menang, dari beat tunggal password ke triple beat.
+
+### Head-to-head D9 vs C6 (entri live V1) — data untuk gate resubmit parent
+Per-dimensi (/10): Hook 9 vs 8, Specificity 10 vs 8, Mechanism 9 vs 8,
+Second beat 9 vs 7, Freshness 8 vs 7 → **D9 menang 5/5**.
+z-score: (45 − 38) / 3.0 = **2.34 ≥ 1.5** → gate z-score LOLOS.
+Keluarga mekanisme D9 (BARU vs C6): router di-reset paksa oleh toddler
+di momen vows + eskalasi pabrik — bukan variasi handoff sinyal C6.
+
+### Final entry (V2)
+"I dropped the vows because your toddler pressed my reset button 11 times during 'I do.' Eleven. I am factory-new and so is your marriage."
+137 chars, 1 line, UTF-8, 25 kata, 3 kalimat. Suara orang pertama router.
+
+### Local check (V2)
+- `MAKEFUN_OUTPUT_DIR=/tmp/alibi-out2 python3 main.py` → exit 0.
+- entry.txt: 137 bytes / 137 chars, 1 line, non-whitespace, mode 0644.
+- Gate format (1–140 chars, satu baris, UTF-8): LULUS.
+- main.py ditulis fresh di sesi ini (write + 2 revisi nyata), stdlib only,
+  hormati MAKEFUN_OUTPUT_DIR, open("wb") + chmod 0644, tanpa tempfile.
+- README/LICENSE/About diverifikasi tetap benar dari ronde 1 (tidak diubah).
+
+### Repo (V2)
+- Lokal: ~/workspace/routers-alibi-v1 (main.py, README.md, LICENSE, REPORT.md).
+- GitHub: karmilanerila/routers-alibi-v1, commit V2 HEAD:main (lihat bawah).
+- STOP sebelum bundle/submit — parent re-bundle + submit.
+
