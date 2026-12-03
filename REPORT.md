@@ -181,6 +181,7 @@ di momen vows + eskalasi pabrik — bukan variasi handoff sinyal C6.
 
 ### Repo (V2)
 - Lokal: ~/workspace/routers-alibi-v1 (main.py, README.md, LICENSE, REPORT.md).
-- GitHub: karmilanerila/routers-alibi-v1, commit V2 HEAD:main (lihat bawah).
+- GitHub: karmilanerila/routers-alibi-v1, commit V2 HEAD:main
+  00aa270029dfa3d7c5fdc7a9423e4a624cbb046f (pushed, verified below).
 - STOP sebelum bundle/submit — parent re-bundle + submit.
 
